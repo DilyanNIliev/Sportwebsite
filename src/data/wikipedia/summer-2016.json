@@ -3,7 +3,7 @@
   "source": "https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table",
   "sourceName": "Wikipedia",
   "licence": "CC BY-SA 4.0",
-  "fetched": "2026-12-01",
+  "fetched": "2027-01-01",
   "rejectedRows": 0,
   "rows": [
     {
@@ -304,7 +304,7 @@
     },
     {
       "pos": 38,
-      "country": "Georgia",
+      "country": "Georgia (country)",
       "gold": 2,
       "silver": 1,
       "bronze": 4,

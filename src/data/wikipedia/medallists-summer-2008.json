@@ -3,7 +3,7 @@
   "source": "https://en.wikipedia.org/wiki/List_of_2008_Summer_Olympics_medal_winners",
   "sourceName": "Wikipedia",
   "licence": "CC BY-SA 4.0",
-  "fetched": "2026-12-01",
+  "fetched": "2027-01-01",
   "eventCount": 302,
   "sportCount": 31,
   "skippedRows": 54,
@@ -1155,7 +1155,7 @@
     {
       "sport": "Judo",
       "event": "Men's 90 kg",
-      "gold": "Irakli Tsirekidze Georgia",
+      "gold": "Irakli Tsirekidze Georgia (country)",
       "silver": "Amar Benikhlef Algeria",
       "bronze": "Hesham Mesbah Egypt"
     },
@@ -1423,7 +1423,7 @@
       "event": "Women's 10 m air pistol",
       "gold": "Guo Wenjun China",
       "silver": "Natalia Paderina Russia",
-      "bronze": "Nino Salukvadze Georgia"
+      "bronze": "Nino Salukvadze Georgia (country)"
     },
     {
       "sport": "Shooting",
@@ -1986,7 +1986,7 @@
       "sport": "Weightlifting",
       "event": "Men's 94 kg",
       "gold": "Szymon Kołecki Poland",
-      "silver": "Arsen Kasabiev Georgia",
+      "silver": "Arsen Kasabiev Georgia (country)",
       "bronze": "Yoandry Hernández Cuba"
     },
     {
